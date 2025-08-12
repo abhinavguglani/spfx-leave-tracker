@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "SPFxApp",
+    "environment": "spo",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "SPFxApp",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.18.2",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "sp-fx-app",
+    "libraryId": "dc2773d4-4d0c-473f-80c9-497a6527f570",
+    "packageManager": "npm",
+    "solutionShortDescription": "SPFxApp description"
+  }
+}
